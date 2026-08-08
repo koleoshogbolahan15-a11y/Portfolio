@@ -5,7 +5,8 @@
 }
 body {
     font-family: Arial, sans-serif;
-    background-color: red;
+    background: #f8fafc;
+    color: 1E293B;
 }
 header{
     background-color: #0F172A;
@@ -45,6 +46,7 @@ nav a:hover{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background: transparent;
 }
 .hero-image img{
     width: 350px;
@@ -101,4 +103,63 @@ nav a:hover{
 .btn-secondary:hover{
     background: #3B82F6;
     color: white;
+}
+.about{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+    background: #FFFFFF;
+    border-radius: 20px;
+}
+.about-title p{
+    color: #3B82F6;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+.about h2{
+    font-size: 2.5rem;
+    color: #0F172A;
+    margin-bottom: 25px;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.about-title h2{
+    text-transform: none;
+}
+.about-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+.about-image img{
+    width: 260px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+.about-content p{
+    color:#475569;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+.about-info{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+.info-card{
+    background: #F8FAFC;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+    transition: 0.3s ease;
+}
+.info-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
 }
