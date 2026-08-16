@@ -25,10 +25,12 @@ nav ul {
     list-style-type: none;
     gap: 25px;
 }
-nav img{
-    width: 60px;
-    height: auto;
+nav a img{
+    width: 90px;
+    height: 90px;
     cursor: pointer;
+    object-fit: contain;
+    display: block;
 }
 nav a{
     text-decoration: none;
@@ -49,9 +51,10 @@ nav a:hover{
     background: transparent;
 }
 .hero-image img{
-    width: 350px;
-    height: auto;
+    width: 300px;
+    height: 300PX;
     border-radius: 50%;
+    object-fit: cover;
     border: 6px solid #3B82F6;
     box-shadow: 0 10px 25px rgba(0,0,0,.2);
 }
@@ -162,4 +165,148 @@ nav a:hover{
 .info-card:hover{
     transform: translateY(-5px);
     box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+.skills{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 30px;
+}
+.skill{
+    width: 100%;
+    padding: 20px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0
+    
+}
+.skill {
+    transition: 0.3s ease;
+}
+.skill:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+.section-title{
+    margin-bottom: 40px;
+}
+.section-title p{
+    color: #3B82F6;
+    font-size: 9rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+.section-title h2{
+    color: #0F172A;
+    font-size: 2.5rem;
+}
+.skills-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+}
+.skill-info{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.skill-info h3{
+    color: #0F172A;
+    font-size: 1rem;
+}
+.skill-info span{
+    color: #64748b;
+    font-size: 0.9rem;
+}
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.progress{
+    height: 100%;
+    background: #3B82F6;
+    border-radius: 20px;
+    animation: fillBar 1.5s ease-out;
+}
+@keyframes fillBar{
+    from {
+        width: 0;
+    }
+}
+.progress.html{
+    width: 90%;
+}
+.progress.css{
+    width: 80%;
+}
+.progress.javascript{
+    width: 75%;
+}
+.progress.git{
+    width: 70%;
+}
+.progress.python{
+    width: 60%;
+}
+@media (max-width: 768px) {
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .about {
+        padding: 50px 20px ;
+            }
+            .about-title h2 {
+                font-size: 2rem;
+            }
+            .about-container {
+                flex-direction: column;
+                gap: 30px;
+            }
+            .about-image img {
+                width: 100%;
+                max-width: 260px;
+            }
+            .about-content {
+                width: 100%;
+            }
+            .about-info {
+                grid-template-columns: 1fr;
+            }
+            .section-title p {
+                font-size: 1.8rem;
+                letter-spacing: 2px;
+            }
+            .section-title h2 {
+                font-size: 0.75rem;
+            }
+}
+@media (max-width: 768px) {
+    header nav {
+        padding: 15px 20px;
+    }
+    header nav ul {
+        gap: 15px;
+    }
+    header nav ul li a {
+        font-size: 0.85rem;
+    }
+}
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 60px 20px;
+    }
+    .hero-content {
+        width: 100%;
+    }
+    .hero-image {
+        width: 100%;
+    }
 }
