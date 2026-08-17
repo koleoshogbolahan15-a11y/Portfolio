@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <style>
+    body{
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f0f0f0;
+    }
+    .cal_body{
+      
+      width: 250px;
+      height: 350px;
+      border-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 3px;
+      background-color: white;
+      border: 1px solid black;
+    }
+    .screen_body{
+      height: 30%;
+      width: 100%;
+      border-radius: 5px;
+      background-color: gray;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      color: #f0f0f0;
+      font-size: 24px;
+      font-weight: bold;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    .button_body{
+      background-color: black;
+      height: 100%;
+      border-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      padding-right: 4px;
+    }
+    .head_button{
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      gap: 1px;
+    }
+    .head_button_2{
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      gap: 1px;
+    }
+    .head_section{
+      display: flex;
+      flex-direction: row;
+      width: 100%;
+      height: 12%;
+      justify-content: space-between;
+      gap: 1px;
+      padding: 2px;
+    }
+  .button_head_button_2{
+    width: 100%;
+    background-color: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  .button_head_button:hover{
+    opacity: 0.9;
+  }
+  .button_head_button_2:hover{
+    opacity: 0.9;
+  }
+  .button_head_button{
+    width: 100%;
+    background-color: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+  .control_section{
+    width: 100%;
+    height: 100%;
+    margin-bottom: 2px;
+    margin-left: 2px;
+    margin-left: 1px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+  }
+  .first{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .second{
+    display: flex;
+    justify-content: center;
+    height: 50%;
+  }
+
+  .third{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .fourth{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+  }
+  .first_button{
+    width: 100%;
+    cursor: pointer;
+    margin: 2px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+  }
+  .first_button:hover {
+    background-color: #22c55e;
+    color: white;
+  }
+  </style>
+</head>
+<body>
+  <div class="cal_body">
+    <div class="screen_body" id="screen">0</div>
+
+    <div class="button_body">
+      <div class="head_section">
+       <div class="head_button">
+        <button class="button_head_button"  onclick="clearScreen()">Clear</button>
+        <button class="button_head_button" onclick="backspace()">⌫</button>
+      </div>
+      
+      <div class="head_button_2">
+        <button class="button_head_button_2">ON</button>
+        <button class="button_head_button_2">OFF</button>
+      </div>
+     </div>
+
+      <div class="control_section">
+        <div class="first">
+          <button class="first_button" onclick="press('9')">9</button>
+          <button class="first_button" onclick="press('8')">8</button>
+          <button class="first_button" onclick="press('7')">7</button>
+          <button class="first_button" onclick="press('+')">+</button>
+        </div>
+        <div class="second">
+          <button class="first_button" onclick="press('6')">6</button>
+          <button class="first_button" onclick="press('5')">5</button>
+          <button class="first_button" onclick="press('4')">4</button>
+          <button class="first_button" onclick="press('-')">-</button>
+        </div>
+        <div class="third">
+          <button class="first_button" onclick="press('3')">3</button>
+          <button class="first_button" onclick="press('2')">2</button>
+          <button class="first_button" onclick="press('1')">1</button>
+          <button class="first_button" onclick="press('*')">*</button>
+        </div>
+        <div class="fourth">
+          <button class="first_button" onclick="press('0')">0</button>
+          <button class="first_button" onclick="press('%')">%</button>
+          <button class="first_button" onclick="press('/')">÷</button>
+          <button class="first_button" onclick="calculate()">=</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+ let screen = document.getElementById("screen");
+
+function press(value) {
+  if (screen.innerText === "0" || screen.innerText === "Error") {
+    screen.innerText = value;
+  } else {
+    screen.innerText += value;
+  }
+}
+
+function clearScreen() {
+  screen.innerText = "0";
+}
+
+function backspace() {
+  screen.innerText = screen.innerText.slice(0, -1);
+  if (screen.innerText === "") screen.innerText = "0";
+}
+
+function calculate() {
+  try {
+    screen.innerText = eval(screen.innerText.replace('%', '/100'));
+  } catch {
+    screen.innerText = "Error";
+  }
+}
+  </script>
+</body>
+</html>

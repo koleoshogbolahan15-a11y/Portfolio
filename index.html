@@ -7,15 +7,27 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <div class="power-screen" id="powerScreen">
+<div class="power-card">
+    <h1>HAEFIZ</h1>
+    <p>Tap the power button to enter my portfolio.</p>
+    <button class="toggle" id="toggle" aria-label="Turn portfolio on">
+        <span class="circle"></span>
+    </button>
+    <span class="power-icon">🚀</span>
+    <span class="status" id="status">OFF</span>
+</div>
+    </div>
+    <div id="website">
     <header>
         <nav>
             <a href="#"><img src="images/LOGO.jpg" alt="HAEFIZ logo"></a>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Skills</a></li>
-                <li><a href="#">Projects</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -47,7 +59,7 @@
     <div class="about-container">
 
         <div class="about-image">
-            <img src="images/logo.png" alt="HAEFIZ logo">
+            <img src="images/PIC.jpg" alt="HAEFIZ logo">
         </div>
 
         <div class="about-content">
@@ -132,7 +144,99 @@
 </div>
     </div>
 </section>
+<section class="projects" id="projects">
+<div class="section-title">
+<p>MY PROJECTS</p>
+<h2>What I've Built</h2>
+</div>
+
+<div class="projects-container">
+<div class="project-card">
+    <h3>Personal Portfolio</h3>
+    <p>A responsive personal website built with HTML, CSS and Javascript.</p>
+    <div class="project-tags">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+    </div>
+    <a href="https://agfocus.github.io/Cole-portfolio/" target="_blank" class="project-btn">View Project</a>
+</div>
+<div class="project-card">
+<h3>Interactive Toggle</h3>
+<p>An interactive ON/OFF interface using JavaScript, CSS aninations and DOM manipulation.</p>
+<div class="project-tags">
+<span>JavaScript</span>
+<span>DOM</span>
+<span>CSS</span>
+</div>
+<a href="https://koleoshogbolahan15-a11y.github.io/Recipe2/" target="_blank" class="project-btn">View Project</a>
+</div>
+<div class="project-card">
+<h3>JavaScript Projects</h3>
+<p>A collection of small projects created while improving my javascript and frontend skills. </p>
+<div class="project-tags">
+<span>JavaScript</span>
+<span>DOM</span>
+<span>CSS</span>
+</div>
+<a href="CALCULATOR.html" class="project-btn">View Projects</a>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+    </div>
+
+    <div class="contact-card">
+
+        <h3>Let's Work Together 🚀</h3>
+
+        <p>
+            Have a project idea or want to work together?
+            Feel free to reach out to me.
+        </p>
+
+        <a href="tel:09127420140" class="contact-btn">
+            📞 09127420140
+        </a>
+
+    </div>
+
+</section>
     </main>
-    <footer></footer>
+    <footer>
+        
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>HÃËFÌZ<span>.</span></h3>
+            <p>
+                Building, learning and creating with code.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 HÃËFÌZ. All rights reserved.</p>
+        <p>Built with HTML, CSS & JavaScript.</p>
+    </div>
+
+
+    </footer>
+    </div>
+    <script src="js/script.js"></script>
 </body>
 </html>
