@@ -1,3 +1,7 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
 * {
     margin: 0;
     padding: 0;
@@ -38,9 +42,7 @@ nav a{
     font-weight: 600;
     transition:  0.3s ease;
 }
-nav a:hover{
-    color: #3B82F6;
-}
+
 .hero{
     max-width: 1200px;
     margin: 0 auto;
@@ -633,4 +635,40 @@ footer {
 
     color: #64748B;
     font-size: 0.85rem;
+}
+
+/* =========================
+   NAVBAR HOVER UNDERLINE
+========================= */
+
+header nav ul li a {
+    position: relative;
+    display: inline-block;
+    padding: 8px 0;
+    color: #F8FAFC;
+}
+
+header nav ul li a::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 3px;
+
+    background: #3B82F6;
+
+    border-radius: 10px;
+
+    transition: width 0.35s ease;
+}
+
+header nav ul li a:hover {
+    color: #60A5FA;
+}
+
+header nav ul li a:hover::after {
+    width: 100%;
 }
